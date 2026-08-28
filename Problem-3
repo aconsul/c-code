@@ -1,0 +1,17 @@
+2-D Array:
+
+You will read 2 numbers from the command line.  
+The array has 2 rows and 3 columns (you can use constants to define the array)
+For row 1, you will use the first number as the first entry, then increment by 1 for the next and then again increment by 1 for the the third.
+For row 2, you will use the second number you read from the command line, and then increment by 1 for each of the two next entries.
+Part-2:
+Finally, you will print out the array - 1 row on each line, each entry separated by "|".
+Extra points if you write a new function call print_array (int[][] my_array) for printing the array.
+
+For example:
+If the 2 numbers you read are 2 and 5, then the final output is:
+2 | 3 | 4 |
+5 | 6 | 7 |
+
+This is very few lines of code.  Hint: You will need 2 for loops.
+Good luck!
